@@ -1,0 +1,109 @@
+/* صفحة كاملة */
+.profile-page {
+  min-height: 100vh;
+  padding-top: 120px;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to bottom right, #0a0a0a, #1a1a1a);
+}
+
+/* الكارد */
+.profile-card {
+  width: 420px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 20px;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 0 35px rgba(0,0,0,0.45);
+}
+
+/* الصورة */
+.avatar-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid gold;
+  object-fit: cover;
+}
+
+/* الاسم والإيميل */
+.profile-name {
+  font-size: 28px;
+  color: white;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-family: 'Playfair Display';
+}
+
+.profile-email {
+  color: #cfcfcf;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* الروول */
+.role-badge {
+  padding: 6px 16px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.role-badge.admin {
+  background: gold;
+  color: black;
+}
+
+.role-badge.user {
+  background: #444;
+  color: white;
+}
+
+/* الأزرار */
+.profile-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn-gold {
+  background: gold;
+  padding: 12px;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.btn-gold:hover {
+  background: #ffe27a;
+}
+
+.btn-dark {
+  background: #222;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.btn-red {
+  background: #ff4b4b;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.btn-red:hover {
+  background: #ff6b6b;
+}

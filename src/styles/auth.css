@@ -1,0 +1,30 @@
+.glass-input {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  color: white;
+  border-radius: 12px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.glass-input:focus {
+  border-color: #facc15;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.glass-btn-gold {
+  padding: 12px;
+  background: linear-gradient(90deg, #facc15, #fbbf24);
+  border-radius: 12px;
+  font-weight: bold;
+  color: black;
+  transition: 0.2s;
+}
+
+.glass-btn-gold:hover {
+  background: linear-gradient(90deg, #fbbf24, #facc15);
+  transform: translateY(-1px);
+}
